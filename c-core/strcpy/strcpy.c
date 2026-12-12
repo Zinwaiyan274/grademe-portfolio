@@ -1,12 +1,11 @@
 char	*gm_strcpy(char *dst, const char *src)
 {
-	int index = 0;
-
-	while (src[index] != '\0')
+	int i = 0;
+	while (src[i] != '\0')
 	{
-		dst[index] = src[index];
-		index++;
+		dst[i] = src[i];
+		i++;
 	}
-	dst[index] = '\0';
+	dst[i] = '\0';
 	return (dst);
 }
